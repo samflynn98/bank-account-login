@@ -1,0 +1,8 @@
+Test Case - Bank Login (Simplified)
+
+Steps to follow:
+1. User creates account
+2. User logs out
+3. User logs in
+4. User deletes account
+5. User reactivates account
